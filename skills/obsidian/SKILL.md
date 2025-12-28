@@ -252,6 +252,3 @@ Common errors and solutions:
 | `Vault not found in Obsidian config` | Vault name doesn't match | Check vault name in Obsidian app settings |
 | `Cannot find note in vault` | Note doesn't exist | Verify note name/path with search |
 
-## Reference
-
-For detailed CLI behavior and additional workarounds, see [CLI_BEHAVIOR.md](../../CLI_BEHAVIOR.md).
